@@ -1,6 +1,6 @@
 {
-  "count": 26,
-  "generated_at": "2026-11-29T06:43:21.885526+00:00",
+  "count": 29,
+  "generated_at": "2026-11-30T06:55:41.640688+00:00",
   "items": [
     {
       "absolute_magnitude_h": 28.72,
@@ -17,6 +17,23 @@
       "pha": false,
       "spkid": "54518711",
       "v_rel_km_s": 10.8186734875783,
+      "visibility_bucket": "large_telescope"
+    },
+    {
+      "absolute_magnitude_h": 26.261,
+      "apparent_mag_estimate": 17.669360945896184,
+      "approach_date": "2026-12-01T18:05:00+00:00",
+      "designation": "2026 WK4",
+      "diameter_estimate_km": null,
+      "diameter_km": null,
+      "distance_au": 0.0191281156626436,
+      "distance_ld": 7.444134686875135,
+      "full_name": "(2026 WK4)",
+      "neo": true,
+      "orbit_class": "APO",
+      "pha": false,
+      "spkid": "54680134",
+      "v_rel_km_s": 14.4947015123572,
       "visibility_bucket": "large_telescope"
     },
     {
@@ -54,6 +71,23 @@
       "visibility_bucket": "large_telescope"
     },
     {
+      "absolute_magnitude_h": 27.173,
+      "apparent_mag_estimate": 18.31449351475544,
+      "approach_date": "2026-12-05T07:43:00+00:00",
+      "designation": "2026 WN4",
+      "diameter_estimate_km": null,
+      "diameter_km": null,
+      "distance_au": 0.0169160399818397,
+      "distance_ld": 6.5832558843894,
+      "full_name": "(2026 WN4)",
+      "neo": true,
+      "orbit_class": "APO",
+      "pha": false,
+      "spkid": "54680137",
+      "v_rel_km_s": 6.5453475359972,
+      "visibility_bucket": "large_telescope"
+    },
+    {
       "absolute_magnitude_h": 27.02,
       "apparent_mag_estimate": 20.417195352337956,
       "approach_date": "2026-12-06T19:09:00+00:00",
@@ -88,20 +122,20 @@
       "visibility_bucket": "large_telescope"
     },
     {
-      "absolute_magnitude_h": 25.291,
-      "apparent_mag_estimate": 17.63604530873138,
+      "absolute_magnitude_h": 25.206,
+      "apparent_mag_estimate": 17.551554411731974,
       "approach_date": "2026-12-08T03:32:00+00:00",
       "designation": "2026 WG",
       "diameter_estimate_km": null,
       "diameter_km": null,
-      "distance_au": 0.0294448307109822,
-      "distance_ld": 11.459115446110571,
+      "distance_au": 0.0294517348784028,
+      "distance_ld": 11.461802357518161,
       "full_name": "(2026 WG)",
       "neo": true,
       "orbit_class": "APO",
       "pha": false,
       "spkid": "54671393",
-      "v_rel_km_s": 6.2541081956393,
+      "v_rel_km_s": 6.25558886651607,
       "visibility_bucket": "large_telescope"
     },
     {
@@ -122,20 +156,20 @@
       "visibility_bucket": "small_telescope"
     },
     {
-      "absolute_magnitude_h": 26.669,
-      "apparent_mag_estimate": 17.97533569632862,
-      "approach_date": "2026-12-11T10:04:00+00:00",
+      "absolute_magnitude_h": 26.737,
+      "apparent_mag_estimate": 18.157766397322906,
+      "approach_date": "2026-12-11T17:02:00+00:00",
       "designation": "2026 WB4",
       "diameter_estimate_km": null,
       "diameter_km": null,
-      "distance_au": 0.0182501794554683,
-      "distance_ld": 7.102466145762078,
+      "distance_au": 0.0192377058279146,
+      "distance_ld": 7.486784154549959,
       "full_name": "(2026 WB4)",
       "neo": true,
       "orbit_class": "ATE",
       "pha": false,
       "spkid": "54680117",
-      "v_rel_km_s": 3.22262214654523,
+      "v_rel_km_s": 3.0693202755706,
       "visibility_bucket": "large_telescope"
     },
     {
@@ -443,6 +477,23 @@
       "spkid": "54100190",
       "v_rel_km_s": 9.83283088510286,
       "visibility_bucket": "large_telescope"
+    },
+    {
+      "absolute_magnitude_h": 20.95,
+      "apparent_mag_estimate": 12.401164151479781,
+      "approach_date": "2027-01-28T23:33:00+00:00",
+      "designation": "2020 OP3",
+      "diameter_estimate_km": null,
+      "diameter_km": null,
+      "distance_au": 0.0195089021426305,
+      "distance_ld": 7.5923262753178715,
+      "full_name": "(2020 OP3)",
+      "neo": true,
+      "orbit_class": "APO",
+      "pha": true,
+      "spkid": "54049356",
+      "v_rel_km_s": 16.8575085051621,
+      "visibility_bucket": "small_telescope"
     }
   ],
   "window_days": 60
