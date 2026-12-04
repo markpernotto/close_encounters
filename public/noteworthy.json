@@ -1,7 +1,59 @@
 {
   "count": 100,
-  "generated_at": "2026-12-03T06:58:08.290152+00:00",
+  "generated_at": "2026-12-04T06:45:52.814296+00:00",
   "items": [
+    {
+      "alert_id": 254,
+      "approach_date": "2026-12-13T05:15:00+00:00",
+      "designation": "2026 XS",
+      "fired_at": "2026-12-04T06:45:20.058540+00:00",
+      "payload": {
+        "days_until_approach": 8,
+        "observation_arc_days": 4
+      },
+      "rationale": "new object with 4-day observation arc; first close approach in 8 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54687214"
+    },
+    {
+      "alert_id": 255,
+      "approach_date": "2026-12-04T22:24:00+00:00",
+      "designation": "2026 XT",
+      "fired_at": "2026-12-04T06:45:20.058540+00:00",
+      "payload": {
+        "days_until_approach": 0,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 0 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54687215"
+    },
+    {
+      "alert_id": 256,
+      "approach_date": "2026-12-07T09:30:00+00:00",
+      "designation": "2026 XV",
+      "fired_at": "2026-12-04T06:45:20.058540+00:00",
+      "payload": {
+        "days_until_approach": 3,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 3 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54687216"
+    },
+    {
+      "alert_id": 257,
+      "approach_date": "2026-12-16T04:39:00+00:00",
+      "designation": "2026 XY",
+      "fired_at": "2026-12-04T06:45:20.058540+00:00",
+      "payload": {
+        "days_until_approach": 11,
+        "observation_arc_days": 2
+      },
+      "rationale": "new object with 2-day observation arc; first close approach in 11 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54687219"
+    },
     {
       "alert_id": 251,
       "approach_date": "2026-12-06T13:32:00+00:00",
@@ -1245,58 +1297,6 @@
       "rationale": "new object with 3-day observation arc; first close approach in 5 days",
       "rule_id": "short_arc_late_warning",
       "spkid": "54660675"
-    },
-    {
-      "alert_id": 158,
-      "approach_date": "2026-10-24T03:43:00+00:00",
-      "designation": "2026 TT3",
-      "fired_at": "2026-10-07T06:59:51.779762+00:00",
-      "payload": {
-        "days_until_approach": 16,
-        "observation_arc_days": 1
-      },
-      "rationale": "new object with 1-day observation arc; first close approach in 16 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54660676"
-    },
-    {
-      "alert_id": 159,
-      "approach_date": "2026-10-12T20:10:00+00:00",
-      "designation": "2026 TV3",
-      "fired_at": "2026-10-07T06:59:51.779762+00:00",
-      "payload": {
-        "days_until_approach": 5,
-        "observation_arc_days": 1
-      },
-      "rationale": "new object with 1-day observation arc; first close approach in 5 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54660678"
-    },
-    {
-      "alert_id": 160,
-      "approach_date": "2026-10-12T04:27:00+00:00",
-      "designation": "2026 TX3",
-      "fired_at": "2026-10-07T06:59:51.779762+00:00",
-      "payload": {
-        "days_until_approach": 4,
-        "observation_arc_days": 1
-      },
-      "rationale": "new object with 1-day observation arc; first close approach in 4 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54660680"
-    },
-    {
-      "alert_id": 147,
-      "approach_date": "2026-10-21T21:07:00+00:00",
-      "designation": "2026 TU1",
-      "fired_at": "2026-10-06T06:59:57.028094+00:00",
-      "payload": {
-        "days_until_approach": 15,
-        "observation_arc_days": 1
-      },
-      "rationale": "new object with 1-day observation arc; first close approach in 15 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54660473"
     }
   ]
 }
