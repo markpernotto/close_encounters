@@ -5,36 +5,8 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:50:14 +0000</lastBuildDate>
-    <pubDate>Sun, 13 Dec 2026 06:50:14 +0000</pubDate>
-    <item>
-      <title>2026 XO1 — 2026-12-13 — 12.99 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54687568</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54687568#2026-12-13T09:27:00+00:00</guid>
-      <pubDate>Sun, 13 Dec 2026 09:27:00 +0000</pubDate>
-      <description>Approach: 2026-12-13T09:27:00+00:00; distance 12.992 LD; velocity 5.7 km/s; orbit class APO; apparent magnitude ~19.3; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 QQ8 — 2026-12-13 — 3.52 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54668182</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54668182#2026-12-13T13:41:00+00:00</guid>
-      <pubDate>Sun, 13 Dec 2026 13:41:00 +0000</pubDate>
-      <description>Approach: 2026-12-13T13:41:00+00:00; distance 3.517 LD; velocity 0.8 km/s; orbit class ATE; apparent magnitude ~21.1; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 XT4 — 2026-12-14 — 0.59 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54689014</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689014#2026-12-14T01:00:00+00:00</guid>
-      <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
-      <description>Approach: 2026-12-14T01:00:00+00:00; distance 0.590 LD; velocity 4.9 km/s; orbit class APO; apparent magnitude ~13.6; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 XU1 — 2026-12-14 — 6.89 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54687633</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54687633#2026-12-14T03:51:00+00:00</guid>
-      <pubDate>Mon, 14 Dec 2026 03:51:00 +0000</pubDate>
-      <description>Approach: 2026-12-14T03:51:00+00:00; distance 6.893 LD; velocity 9.4 km/s; orbit class APO; apparent magnitude ~16.3; visible: large telescope</description>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 07:04:49 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 07:04:49 +0000</pubDate>
     <item>
       <title>2026 WD5 — 2026-12-14 — 3.88 LD</title>
       <link>https://close-encounters.vercel.app/objects/54680173</link>
