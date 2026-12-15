@@ -5,35 +5,14 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:04:49 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 07:04:49 +0000</pubDate>
-    <item>
-      <title>2026 WD5 — 2026-12-14 — 3.88 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54680173</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54680173#2026-12-14T10:40:00+00:00</guid>
-      <pubDate>Mon, 14 Dec 2026 10:40:00 +0000</pubDate>
-      <description>Approach: 2026-12-14T10:40:00+00:00; distance 3.884 LD; velocity 3.2 km/s; orbit class APO; apparent magnitude ~16.7; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 LZ1 — 2026-12-14 — 14.44 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54638041</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54638041#2026-12-14T15:22:00+00:00</guid>
-      <pubDate>Mon, 14 Dec 2026 15:22:00 +0000</pubDate>
-      <description>Approach: 2026-12-14T15:22:00+00:00; distance 14.439 LD; velocity 11.2 km/s; orbit class APO; apparent magnitude ~17.8; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 WD4 — 2026-12-15 — 13.83 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54680119</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54680119#2026-12-15T02:04:00+00:00</guid>
-      <pubDate>Tue, 15 Dec 2026 02:04:00 +0000</pubDate>
-      <description>Approach: 2026-12-15T02:04:00+00:00; distance 13.835 LD; velocity 6.8 km/s; orbit class APO; apparent magnitude ~17.4; visible: large telescope</description>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 06:53:13 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:53:13 +0000</pubDate>
     <item>
       <title>2026 XY — 2026-12-16 — 7.74 LD</title>
       <link>https://close-encounters.vercel.app/objects/54687219</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54687219#2026-12-16T05:17:00+00:00</guid>
       <pubDate>Wed, 16 Dec 2026 05:17:00 +0000</pubDate>
-      <description>Approach: 2026-12-16T05:17:00+00:00; distance 7.739 LD; velocity 16.1 km/s; orbit class APO; apparent magnitude ~16.6; visible: large telescope</description>
+      <description>Approach: 2026-12-16T05:17:00+00:00; distance 7.738 LD; velocity 16.1 km/s; orbit class APO; apparent magnitude ~16.5; visible: large telescope</description>
     </item>
     <item>
       <title>2026 XE5 — 2026-12-18 — 9.08 LD</title>
@@ -104,6 +83,20 @@
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54503176#2026-12-28T06:47:00+00:00</guid>
       <pubDate>Mon, 28 Dec 2026 06:47:00 +0000</pubDate>
       <description>Approach: 2026-12-28T06:47:00+00:00; distance 16.128 LD; velocity 8.4 km/s; orbit class APO; apparent magnitude ~16.9; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 XM6 — 2027-01-02 — 16.37 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54689806</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689806#2027-01-02T11:27:00+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 11:27:00 +0000</pubDate>
+      <description>Approach: 2027-01-02T11:27:00+00:00; distance 16.367 LD; velocity 10.3 km/s; orbit class APO; apparent magnitude ~17.2; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 XP5 — 2027-01-03 — 2.17 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54689785</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689785#2027-01-03T14:05:00+00:00</guid>
+      <pubDate>Sun, 03 Jan 2027 14:05:00 +0000</pubDate>
+      <description>Approach: 2027-01-03T14:05:00+00:00; distance 2.175 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~14.3; visible: large telescope</description>
     </item>
     <item>
       <title>2023 FP1 — 2027-01-05 — 10.40 LD</title>
