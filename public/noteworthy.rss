@@ -5,8 +5,32 @@
     <link>https://close-encounters.vercel.app/alerts</link>
     <description>Threshold-rule alerts: sizeable objects inside the lunar distance, very-close approaches, late-warning new objects. Append-only — corrections are emitted as new alerts.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:43:18 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 06:43:18 +0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:44:36 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:44:36 +0000</pubDate>
+    <item>
+      <title>Alert (short_arc_late_warning): 2026 YO — 2026-12-24</title>
+      <link>https://close-encounters.vercel.app/objects/54691095</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/286</guid>
+      <pubDate>Fri, 18 Dec 2026 06:43:37 +0000</pubDate>
+      <category>short_arc_late_warning</category>
+      <description>new object with 1-day observation arc; first close approach in 6 days</description>
+    </item>
+    <item>
+      <title>Alert (short_arc_late_warning): 2026 YP — 2026-12-27</title>
+      <link>https://close-encounters.vercel.app/objects/54691096</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/287</guid>
+      <pubDate>Fri, 18 Dec 2026 06:43:37 +0000</pubDate>
+      <category>short_arc_late_warning</category>
+      <description>new object with 1-day observation arc; first close approach in 9 days</description>
+    </item>
+    <item>
+      <title>Alert (short_arc_late_warning): 2026 YM — 2027-01-04</title>
+      <link>https://close-encounters.vercel.app/objects/54690659</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/288</guid>
+      <pubDate>Fri, 18 Dec 2026 06:43:37 +0000</pubDate>
+      <category>short_arc_late_warning</category>
+      <description>new object with 1-day observation arc; first close approach in 17 days</description>
+    </item>
     <item>
       <title>Alert (short_arc_late_warning): 2026 XO9 — 2026-12-30</title>
       <link>https://close-encounters.vercel.app/objects/54690254</link>
@@ -782,30 +806,6 @@
       <pubDate>Wed, 21 Oct 2026 06:58:15 +0000</pubDate>
       <category>short_arc_late_warning</category>
       <description>new object with 1-day observation arc; first close approach in 2 days</description>
-    </item>
-    <item>
-      <title>Alert (short_arc_late_warning): 2026 UB1 — 2026-10-28</title>
-      <link>https://close-encounters.vercel.app/objects/54665702</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/189</guid>
-      <pubDate>Wed, 21 Oct 2026 06:58:15 +0000</pubDate>
-      <category>short_arc_late_warning</category>
-      <description>new object with 1-day observation arc; first close approach in 7 days</description>
-    </item>
-    <item>
-      <title>Alert (short_arc_late_warning): 2026 UF — 2026-10-18</title>
-      <link>https://close-encounters.vercel.app/objects/54664688</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/187</guid>
-      <pubDate>Sun, 18 Oct 2026 06:51:47 +0000</pubDate>
-      <category>short_arc_late_warning</category>
-      <description>new object with 1-day observation arc; first close approach in 0 days</description>
-    </item>
-    <item>
-      <title>Alert (short_arc_late_warning): 2026 TB94 — 2026-10-27</title>
-      <link>https://close-encounters.vercel.app/objects/54664520</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/alerts/183</guid>
-      <pubDate>Sat, 17 Oct 2026 06:51:20 +0000</pubDate>
-      <category>short_arc_late_warning</category>
-      <description>new object with 1-day observation arc; first close approach in 9 days</description>
     </item>
   </channel>
 </rss>
