@@ -1,7 +1,33 @@
 {
   "count": 100,
-  "generated_at": "2026-12-18T06:44:36.564680+00:00",
+  "generated_at": "2026-12-19T06:39:42.111763+00:00",
   "items": [
+    {
+      "alert_id": 289,
+      "approach_date": "2026-12-21T10:02:00+00:00",
+      "designation": "2026 YV",
+      "fired_at": "2026-12-19T06:39:08.283070+00:00",
+      "payload": {
+        "days_until_approach": 2,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 2 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54691737"
+    },
+    {
+      "alert_id": 290,
+      "approach_date": "2026-12-20T02:30:00+00:00",
+      "designation": "2026 YX",
+      "fired_at": "2026-12-19T06:39:08.283070+00:00",
+      "payload": {
+        "days_until_approach": 0,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 0 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54691741"
+    },
     {
       "alert_id": 286,
       "approach_date": "2026-12-24T08:12:00+00:00",
@@ -1272,31 +1298,6 @@
       "rationale": "new object with 1-day observation arc; first close approach in 1 days",
       "rule_id": "short_arc_late_warning",
       "spkid": "54668866"
-    },
-    {
-      "alert_id": 190,
-      "approach_date": "2026-10-29T01:26:00+00:00",
-      "designation": "2026 UE2",
-      "fired_at": "2026-10-29T06:46:05.974853+00:00",
-      "payload": {
-        "distance_ld": 0.3218695218587944
-      },
-      "rationale": "distance 0.32 LD on 2026-10-29 (below 0.5 LD threshold)",
-      "rule_id": "very_close_any_size",
-      "spkid": "54667953"
-    },
-    {
-      "alert_id": 188,
-      "approach_date": "2026-10-23T17:36:00+00:00",
-      "designation": "2026 UA1",
-      "fired_at": "2026-10-21T06:58:15.710944+00:00",
-      "payload": {
-        "days_until_approach": 2,
-        "observation_arc_days": 1
-      },
-      "rationale": "new object with 1-day observation arc; first close approach in 2 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54665701"
     }
   ]
 }
