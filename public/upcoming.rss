@@ -5,21 +5,21 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:41:30 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 06:41:30 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:50:54 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 06:50:54 +0000</pubDate>
     <item>
       <title>2026 YF — 2026-12-21 — 8.35 LD</title>
       <link>https://close-encounters.vercel.app/objects/54690651</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54690651#2026-12-21T09:21:00+00:00</guid>
       <pubDate>Mon, 21 Dec 2026 09:21:00 +0000</pubDate>
-      <description>Approach: 2026-12-21T09:21:00+00:00; distance 8.349 LD; velocity 9.4 km/s; orbit class APO; apparent magnitude ~19.1; visible: large telescope</description>
+      <description>Approach: 2026-12-21T09:21:00+00:00; distance 8.346 LD; velocity 9.4 km/s; orbit class APO; apparent magnitude ~19.2; visible: large telescope</description>
     </item>
     <item>
-      <title>2026 YV — 2026-12-21 — 2.66 LD</title>
+      <title>2026 YV — 2026-12-21 — 2.65 LD</title>
       <link>https://close-encounters.vercel.app/objects/54691737</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54691737#2026-12-21T10:02:00+00:00</guid>
       <pubDate>Mon, 21 Dec 2026 10:02:00 +0000</pubDate>
-      <description>Approach: 2026-12-21T10:02:00+00:00; distance 2.657 LD; velocity 8.8 km/s; orbit class APO; apparent magnitude ~13.3; visible: large telescope</description>
+      <description>Approach: 2026-12-21T10:02:00+00:00; distance 2.654 LD; velocity 8.8 km/s; orbit class APO; apparent magnitude ~13.1; visible: large telescope</description>
     </item>
     <item>
       <title>2026 XB3 — 2026-12-22 — 18.45 LD</title>
@@ -36,11 +36,18 @@
       <description>Approach: 2026-12-23T00:43:00+00:00; distance 16.639 LD; velocity 9.9 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
     </item>
     <item>
-      <title>2026 XT6 — 2026-12-23 — 13.30 LD</title>
+      <title>2026 XT6 — 2026-12-23 — 13.29 LD</title>
       <link>https://close-encounters.vercel.app/objects/54690222</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54690222#2026-12-23T11:21:00+00:00</guid>
       <pubDate>Wed, 23 Dec 2026 11:21:00 +0000</pubDate>
-      <description>Approach: 2026-12-23T11:21:00+00:00; distance 13.304 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
+      <description>Approach: 2026-12-23T11:21:00+00:00; distance 13.292 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 YO1 — 2026-12-23 — 2.49 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54692438</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54692438#2026-12-23T18:43:00+00:00</guid>
+      <pubDate>Wed, 23 Dec 2026 18:43:00 +0000</pubDate>
+      <description>Approach: 2026-12-23T18:43:00+00:00; distance 2.493 LD; velocity 6.0 km/s; orbit class APO; apparent magnitude ~17.1; visible: large telescope</description>
     </item>
     <item>
       <title>2026 YG — 2026-12-23 — 8.15 LD</title>
@@ -87,9 +94,9 @@
     <item>
       <title>2026 YP — 2026-12-27 — 1.41 LD</title>
       <link>https://close-encounters.vercel.app/objects/54691096</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54691096#2026-12-27T10:02:00+00:00</guid>
-      <pubDate>Sun, 27 Dec 2026 10:02:00 +0000</pubDate>
-      <description>Approach: 2026-12-27T10:02:00+00:00; distance 1.413 LD; velocity 2.3 km/s; orbit class APO; apparent magnitude ~17.2; visible: large telescope</description>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54691096#2026-12-27T10:05:00+00:00</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:00 +0000</pubDate>
+      <description>Approach: 2026-12-27T10:05:00+00:00; distance 1.413 LD; velocity 2.3 km/s; orbit class APO; apparent magnitude ~17.2; visible: large telescope</description>
     </item>
     <item>
       <title>2026 YD — 2026-12-27 — 13.60 LD</title>
@@ -110,7 +117,14 @@
       <link>https://close-encounters.vercel.app/objects/54689023</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689023#2026-12-28T08:19:00+00:00</guid>
       <pubDate>Mon, 28 Dec 2026 08:19:00 +0000</pubDate>
-      <description>Approach: 2026-12-28T08:19:00+00:00; distance 14.929 LD; velocity 6.6 km/s; orbit class APO; apparent magnitude ~18.9; visible: large telescope</description>
+      <description>Approach: 2026-12-28T08:19:00+00:00; distance 14.930 LD; velocity 6.6 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 YS1 — 2026-12-29 — 19.11 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54692440</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54692440#2026-12-29T08:15:00+00:00</guid>
+      <pubDate>Tue, 29 Dec 2026 08:15:00 +0000</pubDate>
+      <description>Approach: 2026-12-29T08:15:00+00:00; distance 19.106 LD; velocity 12.0 km/s; orbit class APO; apparent magnitude ~18.7; visible: large telescope</description>
     </item>
     <item>
       <title>2026 XO9 — 2026-12-30 — 7.51 LD</title>

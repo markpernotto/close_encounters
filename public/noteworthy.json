@@ -1,7 +1,33 @@
 {
   "count": 100,
-  "generated_at": "2026-12-20T06:41:30.587313+00:00",
+  "generated_at": "2026-12-21T06:50:54.673190+00:00",
   "items": [
+    {
+      "alert_id": 292,
+      "approach_date": "2026-12-23T18:43:00+00:00",
+      "designation": "2026 YO1",
+      "fired_at": "2026-12-21T06:50:03.057657+00:00",
+      "payload": {
+        "days_until_approach": 2,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 2 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54692438"
+    },
+    {
+      "alert_id": 293,
+      "approach_date": "2026-12-29T08:15:00+00:00",
+      "designation": "2026 YS1",
+      "fired_at": "2026-12-21T06:50:03.057657+00:00",
+      "payload": {
+        "days_until_approach": 8,
+        "observation_arc_days": 1
+      },
+      "rationale": "new object with 1-day observation arc; first close approach in 8 days",
+      "rule_id": "short_arc_late_warning",
+      "spkid": "54692440"
+    },
     {
       "alert_id": 291,
       "approach_date": "2026-12-26T05:35:00+00:00",
@@ -1272,32 +1298,6 @@
       "rationale": "new object with 2-day observation arc; first close approach in 6 days",
       "rule_id": "short_arc_late_warning",
       "spkid": "54669261"
-    },
-    {
-      "alert_id": 202,
-      "approach_date": "2026-11-08T02:09:00+00:00",
-      "designation": "2026 VK2",
-      "fired_at": "2026-11-05T06:42:02.125964+00:00",
-      "payload": {
-        "days_until_approach": 2,
-        "observation_arc_days": 2
-      },
-      "rationale": "new object with 2-day observation arc; first close approach in 2 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54669272"
-    },
-    {
-      "alert_id": 192,
-      "approach_date": "2026-11-08T13:50:00+00:00",
-      "designation": "2026 UG4",
-      "fired_at": "2026-11-04T06:41:55.466601+00:00",
-      "payload": {
-        "days_until_approach": 4,
-        "observation_arc_days": 8
-      },
-      "rationale": "new object with 8-day observation arc; first close approach in 4 days",
-      "rule_id": "short_arc_late_warning",
-      "spkid": "54668914"
     }
   ]
 }
