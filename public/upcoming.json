@@ -1,6 +1,6 @@
 {
-  "count": 29,
-  "generated_at": "2026-12-24T14:18:31.967224+00:00",
+  "count": 30,
+  "generated_at": "2026-12-25T14:14:32.393626+00:00",
   "items": [
     {
       "absolute_magnitude_h": 26.107,
@@ -493,6 +493,23 @@
       "pha": false,
       "spkid": "54496852",
       "v_rel_km_s": 9.0254834806825,
+      "visibility_bucket": "large_telescope"
+    },
+    {
+      "absolute_magnitude_h": 29.64,
+      "apparent_mag_estimate": 22.442895514718124,
+      "approach_date": "2027-02-22T06:26:00+00:00",
+      "designation": "2025 UZ7",
+      "diameter_estimate_km": null,
+      "diameter_km": null,
+      "distance_au": 0.0363562518250502,
+      "distance_ld": 14.148849791000256,
+      "full_name": "(2025 UZ7)",
+      "neo": true,
+      "orbit_class": "ATE",
+      "pha": false,
+      "spkid": "54554906",
+      "v_rel_km_s": 7.78137006282074,
       "visibility_bucket": "large_telescope"
     }
   ],

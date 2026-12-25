@@ -5,8 +5,8 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:18:31 +0000</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 14:18:31 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:14:32 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 14:14:32 +0000</pubDate>
     <item>
       <title>2026 XF3 — 2026-12-25 — 13.61 LD</title>
       <link>https://close-encounters.vercel.app/objects/54688381</link>
@@ -209,6 +209,13 @@
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54496852#2027-02-21T20:48:00+00:00</guid>
       <pubDate>Sun, 21 Feb 2027 20:48:00 +0000</pubDate>
       <description>Approach: 2027-02-21T20:48:00+00:00; distance 19.448 LD; velocity 9.0 km/s; orbit class ATE; apparent magnitude ~19.4; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2025 UZ7 — 2027-02-22 — 14.15 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54554906</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54554906#2027-02-22T06:26:00+00:00</guid>
+      <pubDate>Mon, 22 Feb 2027 06:26:00 +0000</pubDate>
+      <description>Approach: 2027-02-22T06:26:00+00:00; distance 14.149 LD; velocity 7.8 km/s; orbit class ATE; apparent magnitude ~22.4; visible: large telescope</description>
     </item>
   </channel>
 </rss>
