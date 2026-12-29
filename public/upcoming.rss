@@ -5,29 +5,8 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:12:15 +0000</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 17:12:15 +0000</pubDate>
-    <item>
-      <title>2026 YS2 — 2026-12-28 — 13.12 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54694284</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694284#2026-12-28T20:02:00+00:00</guid>
-      <pubDate>Mon, 28 Dec 2026 20:02:00 +0000</pubDate>
-      <description>Approach: 2026-12-28T20:02:00+00:00; distance 13.117 LD; velocity 12.5 km/s; orbit class APO; apparent magnitude ~15.6; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 YS1 — 2026-12-29 — 19.13 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54692440</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54692440#2026-12-29T08:36:00+00:00</guid>
-      <pubDate>Tue, 29 Dec 2026 08:36:00 +0000</pubDate>
-      <description>Approach: 2026-12-29T08:36:00+00:00; distance 19.128 LD; velocity 11.9 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
-    </item>
-    <item>
-      <title>2026 YP2 — 2026-12-29 — 1.08 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54694277</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694277#2026-12-29T12:24:00+00:00</guid>
-      <pubDate>Tue, 29 Dec 2026 12:24:00 +0000</pubDate>
-      <description>Approach: 2026-12-29T12:24:00+00:00; distance 1.079 LD; velocity 14.6 km/s; orbit class APO; apparent magnitude ~14.4; visible: large telescope</description>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 15:23:43 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 15:23:43 +0000</pubDate>
     <item>
       <title>2026 XO9 — 2026-12-30 — 7.50 LD</title>
       <link>https://close-encounters.vercel.app/objects/54690254</link>
@@ -48,6 +27,13 @@
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689785#2027-01-03T15:39:00+00:00</guid>
       <pubDate>Sun, 03 Jan 2027 15:39:00 +0000</pubDate>
       <description>Approach: 2027-01-03T15:39:00+00:00; distance 2.193 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~14.3; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 YX2 — 2027-01-03 — 7.50 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54694302</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694302#2027-01-03T20:58:00+00:00</guid>
+      <pubDate>Sun, 03 Jan 2027 20:58:00 +0000</pubDate>
+      <description>Approach: 2027-01-03T20:58:00+00:00; distance 7.504 LD; velocity 7.4 km/s; orbit class APO; apparent magnitude ~19.0; visible: large telescope</description>
     </item>
     <item>
       <title>2026 YM — 2027-01-04 — 17.62 LD</title>
@@ -188,6 +174,27 @@
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54342554#2027-02-23T01:24:00+00:00</guid>
       <pubDate>Tue, 23 Feb 2027 01:24:00 +0000</pubDate>
       <description>Approach: 2027-02-23T01:24:00+00:00; distance 16.239 LD; velocity 5.6 km/s; orbit class APO; apparent magnitude ~18.4; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2022 DQ2 — 2027-02-26 — 19.00 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54248549</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54248549#2027-02-26T01:53:00+00:00</guid>
+      <pubDate>Fri, 26 Feb 2027 01:53:00 +0000</pubDate>
+      <description>Approach: 2027-02-26T01:53:00+00:00; distance 19.000 LD; velocity 20.8 km/s; orbit class APO; apparent magnitude ~18.7; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 DS8 — 2027-02-26 — 13.65 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54604135</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54604135#2027-02-26T09:34:00+00:00</guid>
+      <pubDate>Fri, 26 Feb 2027 09:34:00 +0000</pubDate>
+      <description>Approach: 2027-02-26T09:34:00+00:00; distance 13.652 LD; velocity 17.5 km/s; orbit class APO; apparent magnitude ~19.2; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2012 TF79 — 2027-02-26 — 12.80 LD</title>
+      <link>https://close-encounters.vercel.app/objects/50610198</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/50610198#2027-02-26T11:20:00+00:00</guid>
+      <pubDate>Fri, 26 Feb 2027 11:20:00 +0000</pubDate>
+      <description>Approach: 2027-02-26T11:20:00+00:00; distance 12.797 LD; velocity 0.5 km/s; orbit class APO; apparent magnitude ~20.0; visible: large telescope</description>
     </item>
   </channel>
 </rss>
