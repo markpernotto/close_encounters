@@ -1,24 +1,7 @@
 {
-  "count": 27,
-  "generated_at": "2026-12-29T15:23:43.592819+00:00",
+  "count": 26,
+  "generated_at": "2026-12-30T14:41:07.137745+00:00",
   "items": [
-    {
-      "absolute_magnitude_h": 24.667,
-      "apparent_mag_estimate": 16.09177419626994,
-      "approach_date": "2026-12-30T05:39:00+00:00",
-      "designation": "2026 XO9",
-      "diameter_estimate_km": null,
-      "diameter_km": null,
-      "distance_au": 0.0192732448711856,
-      "distance_ld": 7.500614969326382,
-      "full_name": "(2026 XO9)",
-      "neo": true,
-      "orbit_class": "APO",
-      "pha": false,
-      "spkid": "54690254",
-      "v_rel_km_s": 10.4537792319529,
-      "visibility_bucket": "large_telescope"
-    },
     {
       "absolute_magnitude_h": 24.037,
       "apparent_mag_estimate": 17.15468572506,
@@ -123,19 +106,19 @@
     },
     {
       "absolute_magnitude_h": 22.02,
-      "apparent_mag_estimate": 13.68821899089247,
+      "apparent_mag_estimate": 13.688217529749476,
       "approach_date": "2027-01-13T19:24:00+00:00",
       "designation": "2024 RR14",
       "diameter_estimate_km": null,
       "diameter_km": null,
-      "distance_au": 0.0215597538510784,
-      "distance_ld": 8.39046115748557,
+      "distance_au": 0.0215597393439299,
+      "distance_ld": 8.390455511703765,
       "full_name": "(2024 RR14)",
       "neo": true,
       "orbit_class": "APO",
       "pha": false,
       "spkid": "54471049",
-      "v_rel_km_s": 8.04871087016022,
+      "v_rel_km_s": 8.04871144526327,
       "visibility_bucket": "large_telescope"
     },
     {
