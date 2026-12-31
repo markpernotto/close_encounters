@@ -1,6 +1,6 @@
 {
-  "count": 26,
-  "generated_at": "2026-12-30T14:41:07.137745+00:00",
+  "count": 27,
+  "generated_at": "2026-12-31T14:53:16.674359+00:00",
   "items": [
     {
       "absolute_magnitude_h": 24.037,
@@ -85,6 +85,23 @@
       "pha": false,
       "spkid": "54350433",
       "v_rel_km_s": 2.72242018066942,
+      "visibility_bucket": "large_telescope"
+    },
+    {
+      "absolute_magnitude_h": 25.039,
+      "apparent_mag_estimate": 17.664812039759884,
+      "approach_date": "2027-01-08T22:00:00+00:00",
+      "designation": "2026 YK3",
+      "diameter_estimate_km": null,
+      "diameter_km": null,
+      "distance_au": 0.0335090725631291,
+      "distance_ld": 13.040806203371238,
+      "full_name": "(2026 YK3)",
+      "neo": true,
+      "orbit_class": "APO",
+      "pha": false,
+      "spkid": "54694368",
+      "v_rel_km_s": 15.8089926573273,
       "visibility_bucket": "large_telescope"
     },
     {
