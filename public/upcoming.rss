@@ -5,49 +5,77 @@
     <link>https://close-encounters.vercel.app</link>
     <description>Near-Earth objects forecast to pass close to Earth in the next 60 days. Sourced from NASA JPL CNEOS.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:53:16 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 14:53:16 +0000</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:19:39 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 15:19:39 +0000</pubDate>
     <item>
-      <title>2026 XM6 — 2027-01-02 — 16.36 LD</title>
+      <title>2026 YM3 — 2027-01-02 — 1.60 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54694370</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694370#2027-01-02T05:10:00+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 05:10:00 +0000</pubDate>
+      <description>Approach: 2027-01-02T05:10:00+00:00; distance 1.599 LD; velocity 7.3 km/s; orbit class APO; apparent magnitude ~16.4; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 YT3 — 2027-01-02 — 7.27 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54694377</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694377#2027-01-02T09:59:00+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 09:59:00 +0000</pubDate>
+      <description>Approach: 2027-01-02T09:59:00+00:00; distance 7.267 LD; velocity 6.0 km/s; orbit class ATE; apparent magnitude ~18.1; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 XM6 — 2027-01-02 — 16.35 LD</title>
       <link>https://close-encounters.vercel.app/objects/54689806</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689806#2027-01-02T11:18:00+00:00</guid>
-      <pubDate>Sat, 02 Jan 2027 11:18:00 +0000</pubDate>
-      <description>Approach: 2027-01-02T11:18:00+00:00; distance 16.356 LD; velocity 10.3 km/s; orbit class APO; apparent magnitude ~17.2; visible: large telescope</description>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689806#2027-01-02T11:17:00+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 11:17:00 +0000</pubDate>
+      <description>Approach: 2027-01-02T11:17:00+00:00; distance 16.353 LD; velocity 10.3 km/s; orbit class APO; apparent magnitude ~17.1; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2023 FP1 — 2027-01-03 — 12.23 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54350433</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54350433#2027-01-03T01:30:00+00:00</guid>
+      <pubDate>Sun, 03 Jan 2027 01:30:00 +0000</pubDate>
+      <description>Approach: 2027-01-03T01:30:00+00:00; distance 12.228 LD; velocity 2.9 km/s; orbit class APO; apparent magnitude ~19.0; visible: large telescope</description>
     </item>
     <item>
       <title>2026 XP5 — 2027-01-03 — 2.19 LD</title>
       <link>https://close-encounters.vercel.app/objects/54689785</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689785#2027-01-03T15:39:00+00:00</guid>
-      <pubDate>Sun, 03 Jan 2027 15:39:00 +0000</pubDate>
-      <description>Approach: 2027-01-03T15:39:00+00:00; distance 2.193 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~14.3; visible: large telescope</description>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54689785#2027-01-03T15:40:00+00:00</guid>
+      <pubDate>Sun, 03 Jan 2027 15:40:00 +0000</pubDate>
+      <description>Approach: 2027-01-03T15:40:00+00:00; distance 2.194 LD; velocity 7.2 km/s; orbit class APO; apparent magnitude ~14.3; visible: large telescope</description>
     </item>
     <item>
       <title>2026 YX2 — 2027-01-03 — 7.50 LD</title>
       <link>https://close-encounters.vercel.app/objects/54694302</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694302#2027-01-03T20:58:00+00:00</guid>
-      <pubDate>Sun, 03 Jan 2027 20:58:00 +0000</pubDate>
-      <description>Approach: 2027-01-03T20:58:00+00:00; distance 7.504 LD; velocity 7.4 km/s; orbit class APO; apparent magnitude ~19.0; visible: large telescope</description>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694302#2027-01-03T21:03:00+00:00</guid>
+      <pubDate>Sun, 03 Jan 2027 21:03:00 +0000</pubDate>
+      <description>Approach: 2027-01-03T21:03:00+00:00; distance 7.505 LD; velocity 7.4 km/s; orbit class APO; apparent magnitude ~19.2; visible: large telescope</description>
     </item>
     <item>
-      <title>2026 YM — 2027-01-04 — 17.62 LD</title>
+      <title>2026 YM — 2027-01-04 — 17.61 LD</title>
       <link>https://close-encounters.vercel.app/objects/54690659</link>
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54690659#2027-01-04T23:33:00+00:00</guid>
       <pubDate>Mon, 04 Jan 2027 23:33:00 +0000</pubDate>
-      <description>Approach: 2027-01-04T23:33:00+00:00; distance 17.615 LD; velocity 6.8 km/s; orbit class APO; apparent magnitude ~18.8; visible: large telescope</description>
+      <description>Approach: 2027-01-04T23:33:00+00:00; distance 17.612 LD; velocity 6.8 km/s; orbit class APO; apparent magnitude ~18.7; visible: large telescope</description>
     </item>
     <item>
-      <title>2023 FP1 — 2027-01-05 — 10.40 LD</title>
-      <link>https://close-encounters.vercel.app/objects/54350433</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54350433#2027-01-05T02:23:00+00:00</guid>
-      <pubDate>Tue, 05 Jan 2027 02:23:00 +0000</pubDate>
-      <description>Approach: 2027-01-05T02:23:00+00:00; distance 10.396 LD; velocity 2.7 km/s; orbit class APO; apparent magnitude ~18.7; visible: large telescope</description>
+      <title>2026 YS3 — 2027-01-05 — 3.28 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54694375</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694375#2027-01-05T06:01:00+00:00</guid>
+      <pubDate>Tue, 05 Jan 2027 06:01:00 +0000</pubDate>
+      <description>Approach: 2027-01-05T06:01:00+00:00; distance 3.284 LD; velocity 3.8 km/s; orbit class APO; apparent magnitude ~17.0; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2026 YW3 — 2027-01-07 — 17.68 LD</title>
+      <link>https://close-encounters.vercel.app/objects/54694380</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694380#2027-01-07T20:52:00+00:00</guid>
+      <pubDate>Thu, 07 Jan 2027 20:52:00 +0000</pubDate>
+      <description>Approach: 2027-01-07T20:52:00+00:00; distance 17.684 LD; velocity 9.1 km/s; orbit class APO; apparent magnitude ~19.1; visible: large telescope</description>
     </item>
     <item>
       <title>2026 YK3 — 2027-01-08 — 13.04 LD</title>
       <link>https://close-encounters.vercel.app/objects/54694368</link>
-      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694368#2027-01-08T22:00:00+00:00</guid>
-      <pubDate>Fri, 08 Jan 2027 22:00:00 +0000</pubDate>
-      <description>Approach: 2027-01-08T22:00:00+00:00; distance 13.041 LD; velocity 15.8 km/s; orbit class APO; apparent magnitude ~17.7; visible: large telescope</description>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/54694368#2027-01-08T22:06:00+00:00</guid>
+      <pubDate>Fri, 08 Jan 2027 22:06:00 +0000</pubDate>
+      <description>Approach: 2027-01-08T22:06:00+00:00; distance 13.041 LD; velocity 15.8 km/s; orbit class APO; apparent magnitude ~17.6; visible: large telescope</description>
     </item>
     <item>
       <title>2014 BP — 2027-01-13 — 8.63 LD</title>
@@ -195,6 +223,13 @@
       <guid isPermaLink="false">https://close-encounters.vercel.app/objects/50610198#2027-02-26T11:20:00+00:00</guid>
       <pubDate>Fri, 26 Feb 2027 11:20:00 +0000</pubDate>
       <description>Approach: 2027-02-26T11:20:00+00:00; distance 12.797 LD; velocity 0.5 km/s; orbit class APO; apparent magnitude ~20.0; visible: large telescope</description>
+    </item>
+    <item>
+      <title>2017 DS37 — 2027-03-01 — 10.38 LD</title>
+      <link>https://close-encounters.vercel.app/objects/50770165</link>
+      <guid isPermaLink="false">https://close-encounters.vercel.app/objects/50770165#2027-03-01T17:31:00+00:00</guid>
+      <pubDate>Mon, 01 Mar 2027 17:31:00 +0000</pubDate>
+      <description>Approach: 2027-03-01T17:31:00+00:00; distance 10.380 LD; velocity 5.9 km/s; orbit class ATE; apparent magnitude ~19.4; visible: large telescope</description>
     </item>
   </channel>
 </rss>
